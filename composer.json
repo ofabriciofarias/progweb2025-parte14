@@ -1,0 +1,17 @@
+{
+    "name": "labex/progweb2025-parte14",
+    "autoload": {
+        "psr-4": {
+            "Labex\\Progweb2025Parte14\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ofabriciofarias",
+            "email": "fabriciosf@ufpa.br"
+        }
+    ],
+    "require": {
+        "phpmailer/phpmailer": "^7.0"
+    }
+}
